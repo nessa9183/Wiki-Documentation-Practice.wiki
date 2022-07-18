@@ -1,4 +1,4 @@
-**Below is a list of all VM instances in production;**
+**Below is a list of VM instances in production;**
 
 | No.  | Virtual Machines/Clusters/Node  | Virtual Machines/Clusters/Node  | Configurations(machine requirements, memory, cpu and other resource configurations)| Workloads/Applications/other Configs running on VM''s/Clusters  | Owner/Status  | Security Standard/Level (like current patch level, latest recommended updates?) | Security Standard/Level (like current patch level, latest recommended updates?)  | Security Standard/Level (like current patch level, latest recommended updates?)  |
 | ------- | --- | --- | ------- | --- | --- | ------- | --- | --- |
