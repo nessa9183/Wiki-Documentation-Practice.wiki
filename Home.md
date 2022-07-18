@@ -1,4 +1,4 @@
-| Syntax       |Description |   CADASDAS  |     DDDSSS        |        DSDSS     |      54KGDPG            |        FGFDS    |  FGGF     
+| Syntax       |Description  |                |             |             |             |          |     
 |--------------|-------------|----------------|-------------|-------------|---------------|----------------|--------------|--------------|
 |               | gjggdesdvx |gliioh lkjlj      |             |             |               |                |              |              |         
 |              |             |                |             |             |               |                |              |
