@@ -2,7 +2,7 @@
 
 ### Step 1
 
-Create a network definition file and test it for the chain that is to be indexed. Leverage the ingestor repo for sample files and create the network definition file for the chain in that repo.
+Create a network definition file and test it for the chain that is to be indexed. Leverage the ingestor repo for sample files and create the network definition file for the chain in that repo (clone the repo and create teh network definition file in it).
 
 ### Step 2
 
@@ -99,7 +99,7 @@ source ~/.bash-profile
 
 ## Building
 
-Clone the ingestor repo:
+Clone the ingestor repo (If you have not yet cloned it as instructed in step 1):
 
 ```
 git clone https://github.com/covalenthq/ingestor.git
@@ -169,5 +169,6 @@ mix server --streaming-blocks
 
 login to postico and check in the table if the blockchain data is syncing
 (where database name is blockchain, Schema name is streaming and the table name is blocks).
+
 
 
