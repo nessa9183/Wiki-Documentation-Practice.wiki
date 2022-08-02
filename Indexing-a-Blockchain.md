@@ -18,6 +18,6 @@ Utilizing a public RPC and an ingestor to ingest and sync the data into the post
 
 ### Getting Started
 
-### Setup
+### Setup/Pre-requisites
 
 Build environment setup (macOS)
