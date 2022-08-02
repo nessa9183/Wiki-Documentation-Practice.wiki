@@ -16,7 +16,9 @@ Gather information on whether we need to deploy a Virtual machine to sync the bl
 Utilizing a public RPC and an ingestor to ingest and sync the data into the postgresql database.
 
 
-### Getting Started
+
+
+## Getting Started
 
 ## Setup
 
@@ -76,8 +78,7 @@ nano .bash_profile
 export[variable_name] = [variable_value]
 ```
 
-* In this process, I set the following env variables:
-# change the blockchain information as required
+* In this process, I set the following env variables (change the blockchain information as required):
   
 ```
 export DATABASE_URL=postgresql://localhost:5432/blockchains	
@@ -145,8 +146,7 @@ To run the Ingestor in standalone server mode:
 mix server
 ```
 
-To run the Ingestor with jobs enabled:
-#where database name is blockchain, Schema name is streaming and the table name is blocks.
+To run the Ingestor with jobs enabled (where database name is blockchain, Schema name is streaming and the table name is blocks):
 
 ```
 mix server --streaming-blocks
@@ -155,6 +155,6 @@ mix server --streaming-blocks
 ## Check for the blockchain data
 
 login to postico and check in the table if the data is syncing
-#where database name is blockchain, Schema name is streaming and the table name is blocks.
+(where database name is blockchain, Schema name is streaming and the table name is blocks).
 
 
