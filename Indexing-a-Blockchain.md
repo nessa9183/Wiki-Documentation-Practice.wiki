@@ -167,7 +167,7 @@ mix server --streaming-blocks
 
 ## Check for the blockchain data in the database
 
-login to postico and check in the table if the data is syncing
+login to postico and check in the table if the blockchain data is syncing
 (where database name is blockchain, Schema name is streaming and the table name is blocks).
 
 
