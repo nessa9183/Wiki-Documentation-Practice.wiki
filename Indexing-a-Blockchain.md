@@ -55,9 +55,10 @@ make install
 brew services restart postgresql
 ```
 
-Install Postico:
+Install Postico (a postgresql client tool for Mac):
 
 ```
+https://mac.filehorse.com/download-postico/
 ```
 
 
@@ -78,7 +79,7 @@ nano .bash_profile
 export[variable_name] = [variable_value]
 ```
 
-* In this process, I set the following env variables (change the blockchain information as required):
+* In this process, the following env variables have been set (change the variable_value as required):
   
 ```
 export DATABASE_URL=postgresql://localhost:5432/blockchains	
@@ -87,13 +88,13 @@ export NODE_ETHEREUM_KOVAN=<public RPC>
 export NETWORKS=EthereumKovan
 export EthereumMainnet_max_concurrency=4
 export EthereumMainnet_chunk_size=100
-export MIX_ENV=mix release
+export MIX_ENV=dev
 ```
 
 3) Execute the new .bash_profile by using:
    
 ```
-export[variable_name] = [variable_value]
+source ~/.bash-profile
 ```
 
 ## Building
@@ -164,7 +165,7 @@ To run the Ingestor with jobs enabled (where database name is blockchain, Schema
 mix server --streaming-blocks
 ```
 
-## Check for the blockchain data
+## Check for the blockchain data in the database
 
 login to postico and check in the table if the data is syncing
 (where database name is blockchain, Schema name is streaming and the table name is blocks).
