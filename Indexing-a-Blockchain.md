@@ -13,7 +13,7 @@ Gather information on whether we need to deploy a Virtual machine to sync the bl
 
 ### Step 3
 
-Utilizing a public RPC and an ingestor to ingest and sync the data into the postgresql database.
+Utilizing a public RPC and an ingestor to ingest and sync the blockchain data into the postgresql database.
 
 
 
@@ -97,6 +97,18 @@ export[variable_name] = [variable_value]
 ```
 
 ## Building
+
+Clone the ingestor repo:
+
+```
+git clone https://github.com/covalenthq/ingestor.git
+```
+
+Change directory to the ingestor:
+
+```
+cd ingestor
+```
 
 Retrieve/update dependencies:
 
