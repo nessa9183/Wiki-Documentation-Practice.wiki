@@ -1,4 +1,4 @@
-## Indexing a Blockchain 
+## Indexing a Blockchain
 
 ### Step 1
 
