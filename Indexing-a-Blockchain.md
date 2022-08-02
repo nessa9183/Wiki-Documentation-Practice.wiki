@@ -1,6 +1,6 @@
 ## Indexing a Blockchain 
 
-##Step 1
+## Step 1
 
 Create a network definition file and test it for the chain that is to be indexed. Leverage the ingestor repo for sample files and create the network definition file for the chain in that repo.
 
@@ -16,7 +16,7 @@ Gather information on whether we need to deploy a Virtual machine to sync the bl
 
 Utilizing a public RPC and an ingestor to ingest and sync the data into the postgresql database
 
-
+## Lets Get Started
 
 ## Setup
 
