@@ -1,4 +1,4 @@
-** Documented list of VM instances in production;**
+## Documented list of VM instances in production:
 
 See link below to Google spreadsheet   
 
