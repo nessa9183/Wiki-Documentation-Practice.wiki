@@ -18,6 +18,143 @@ Utilizing a public RPC and an ingestor to ingest and sync the data into the post
 
 ### Getting Started
 
-### Setup
+## Setup
 
-Build environment setup (macOS)
+### Build environment setup (macOS) 
+
+Install Elixir:
+
+```
+$ brew install elixir
+```
+
+Install a Rust toolchain, for building Rust-based native dependencies:
+
+```
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+```
+
+Install a local PostgreSQL server:
+
+```
+brew install postgresql
+brew services start 
+```
+
+Install the Covalent fork of the PostgreSQL PGMP extension, and restart your PostgreSQL server:
+
+```
+brew install gmp pkg-config
+
+git clone -b covalent https://github.com/tsutsu/pgmp
+cd pgmp
+make
+make install
+brew services restart postgresql
+```
+
+Install Postico:
+
+```
+```
+
+
+### OS environment variable setup
+
+Set OS environment variables on the command-line:
+
+1) Find the path to .bash_profile and open using a text editor
+
+```
+~/.bash-profile
+nano .bash_profile
+```
+
+2) Use export command to add new environment variables
+
+```
+export[variable_name] = [variable_value]
+```
+
+* In this process, I set the following env variables:
+# change the blockchain information as required
+  
+```
+export DATABASE_URL=postgresql://localhost:5432/blockchains	
+export JOBS=streaming_blocks
+export NODE_ETHEREUM_KOVAN=<public RPC>
+export NETWORKS=EthereumKovan
+export EthereumMainnet_max_concurrency=4
+export EthereumMainnet_chunk_size=100
+export MIX_ENV=mix release
+```
+
+3) Execute the new .bash_profile by using:
+   
+```
+export[variable_name] = [variable_value]
+```
+
+## Building
+
+Retrieve/update dependencies:
+
+```
+mix deps.get
+```
+
+Compile project and all dependencies:
+
+```
+mix compile
+```
+
+
+## Running
+
+### blockchains database setup
+
+Before first run, you must initialize your local blockchains database.
+
+Create the database:
+
+```
+mix ecto.create
+```
+
+
+Run the project-specific migrations:
+
+```
+mix ecto.migrate
+```
+
+### Interactive Development
+
+To work with the Ingestor interactively using a Read-Eval-Print Loop (REPL):
+
+```
+iex -S mix
+```
+
+### Server mode
+
+To run the Ingestor in standalone server mode:
+
+```
+mix server
+```
+
+To run the Ingestor with jobs enabled:
+#where database name is blockchain, Schema name is streaming and the table name is blocks.
+
+```
+mix server --streaming-blocks
+```
+
+## Check for the blockchain data
+
+login to postico and check in the table if the data is syncing
+#where database name is blockchain, Schema name is streaming and the table name is blocks.
+
+
