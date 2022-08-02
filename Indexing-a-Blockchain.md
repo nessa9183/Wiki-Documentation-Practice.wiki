@@ -1,4 +1,4 @@
-## Indexing a Blockchain 
+### Indexing a Blockchain 
 
 ## Step 1
 
@@ -16,7 +16,7 @@ Gather information on whether we need to deploy a Virtual machine to sync the bl
 
 Utilizing a public RPC and an ingestor to ingest and sync the data into the postgresql database
 
-## Lets Get Started
+## Getting Started
 
 ## Setup
 
