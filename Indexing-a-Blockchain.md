@@ -2,7 +2,13 @@
 
 ### Step 1
 
-Create a network definition file and test it for the chain that is to be indexed. Leverage the ingestor repo for sample files and create the network definition file for the chain in that repo (clone the repo and create teh network definition file in it).
+Create a network definition file and test it for the chain that is to be indexed. Clone the ingestor repo and create the network definition file for the chain in that repo.
+
+Clone the ingestor repo:
+
+```
+git clone https://github.com/covalenthq/ingestor.git
+```
 
 ### Step 2
 
@@ -36,7 +42,7 @@ Install a Rust toolchain, for building Rust-based native dependencies:
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 ```
 
-Install a local PostgreSQL server:
+Install a local PostgreSQL server:e
 
 ```
 brew install postgresql
@@ -169,6 +175,5 @@ mix server --streaming-blocks
 
 login to postico and check in the table if the blockchain data is syncing
 (where database name is blockchain, Schema name is streaming and the table name is blocks).
-
 
 
